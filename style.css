@@ -1,0 +1,279 @@
+/* 
+  STYLE.CSS 
+  Design minimalista ed elegante per "Il Mistero dell'Albedo"
+  Autore: Egidio M. Corti
+*/
+
+:root {
+    --bg-color: #0a0c10;
+    --card-bg: #161b22;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --accent-color: #c5a059; /* Oro elegante */
+    --accent-hover: #d4af37;
+    --border-color: rgba(197, 160, 89, 0.2);
+    --max-width: 900px;
+    --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+    --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-primary);
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* --- NAVIGAZIONE --- */
+header {
+    border-bottom: 1px solid var(--border-color);
+    padding: 1.5rem 0;
+    position: sticky;
+    top: 0;
+    background: rgba(10, 12, 16, 0.95);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+nav {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+}
+
+.logo {
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--accent-color);
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 1.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover, .nav-links a.active {
+    color: var(--accent-color);
+}
+
+/* --- LAYOUT GENERALE --- */
+main {
+    max-width: var(--max-width);
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+    min-height: 70vh;
+}
+
+section {
+    margin-bottom: 6rem;
+}
+
+h1, h2, h3 {
+    font-family: var(--font-serif);
+    color: var(--accent-color);
+    margin-bottom: 1.5rem;
+}
+
+h1 {
+    font-size: 3rem;
+    line-height: 1.1;
+}
+
+h2 {
+    font-size: 2rem;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 0.5rem;
+    display: inline-block;
+}
+
+p {
+    margin-bottom: 1.2rem;
+    color: var(--text-primary);
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* --- HERO SECTION --- */
+.hero {
+    text-align: center;
+    padding: 10rem 0;
+    border-bottom: 1px solid var(--border-color);
+    background: linear-gradient(rgba(10, 10, 10, 0.5), rgba(10, 10, 10, 0.5)), url('IMMAGINI/copertina.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 70vh;
+}
+
+.hero h1 {
+    margin-bottom: 1rem;
+    font-style: italic;
+    font-size: 3.5rem;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+.hero p {
+    font-size: 1.4rem;
+    color: white;
+    max-width: 800px;
+    margin: 0 auto 2.5rem;
+    text-align: center;
+    text-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+/* --- BOTTONI --- */
+.btn {
+    display: inline-block;
+    background-color: transparent;
+    color: var(--accent-color);
+    border: 1px solid var(--accent-color);
+    padding: 0.8rem 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: var(--bg-color);
+}
+
+.btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+/* --- IMMAGINI --- */
+.book-container {
+    width: 280px;
+    margin: 0 auto 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+    transition: transform 0.3s ease;
+}
+
+.book-container:hover {
+    transform: scale(1.02);
+}
+
+.book-cover {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--border-color);
+}
+
+/* --- GRIGLIA CONTATTI --- */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    margin-top: 2rem;
+}
+
+.contact-info h3 {
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+    color: var(--text-secondary);
+}
+
+.contact-info p {
+    font-size: 1.3rem;
+    margin-bottom: 1.5rem;
+}
+
+/* --- SOCIAL ICONS --- */
+.social-links {
+    display: flex;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.social-links a {
+    color: var(--accent-color);
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-3px);
+    color: var(--text-primary);
+}
+
+.social-links svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+}
+
+/* --- FOOTER --- */
+footer {
+    border-top: 1px solid var(--border-color);
+    padding: 4rem 0;
+    text-align: center;
+    background-color: var(--card-bg);
+}
+
+.footer-content {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+.footer-nav {
+    margin-bottom: 2rem;
+}
+
+.footer-nav a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    margin: 0 1rem;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.copyright {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin-top: 2rem;
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 768px) {
+    h1 { font-size: 2.2rem; }
+    .nav-links { display: none; } /* Semplificazione per mobile */
+    .contact-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .hero { padding: 4rem 0; }
+}
